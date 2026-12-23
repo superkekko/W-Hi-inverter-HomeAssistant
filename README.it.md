@@ -15,3 +15,6 @@ Potenza fotovoltaico, batteria (+ scarica / - carica), rete (+ prelievo / - immi
 
 ## Scoperta registri
 Pagina del dispositivo → *Scarica diagnostica*: contiene i registri holding 0-60.
+
+## Marchi
+Nome e logo Western CO appartengono a Western CO. Il progetto non è affiliato né approvato dall'azienda, e la licenza MIT non copre il logo.

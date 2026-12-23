@@ -15,3 +15,6 @@ Solar, battery (+ discharge / - charge), grid (+ import / - export) and home pow
 
 ## Register discovery
 Device page → *Download diagnostics* returns holding registers 0-60.
+
+## Trademarks
+The Western CO name and logo belong to Western CO. This project is not affiliated with or endorsed by the company, and the MIT license does not cover the logo.
