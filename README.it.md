@@ -18,7 +18,27 @@ Non ufficiale: la mappa dei registri è ricavata per osservazione.
 3. Impostazioni → Dispositivi e servizi → Aggiungi integrazione → *Western CO W-Hi Inverter*.
 
 ## Entità
-Potenza fotovoltaico, batteria (+ scarica / - carica), rete (+ prelievo / - immissione) e casa, carica batteria, tensione di rete, tensione e corrente delle stringhe, e sei contatori kWh per la dashboard Energia (integrati dalla potenza, quindi approssimati).
+Potenze (fotovoltaico, casa, batteria, rete, più prelievo/immissione e carica/scarica separati), carica batteria, tensione di rete, stringhe, autosufficienza (istantanea, oggi, ieri, mese, anno) e contatori kWh (totale e giornaliero per ogni flusso; mese e anno per casa e prelievo).
+
+Segni grezzi: batteria + scarica / - carica, rete - prelievo / + immissione. I kWh sono integrati dalla potenza, quindi approssimati, e partono da zero all'installazione.
+
+## Sostituire gli helper
+
+| Helper | Sostituito da |
+|---|---|
+| `sensor.potenza_rete_prelievo` | `sensor.inverter_grid_import_power` |
+| `sensor.potenza_rete_immisione` | `sensor.inverter_grid_export_power` |
+| `sensor.potenza_batteria_in_carica` | `sensor.inverter_battery_charge_power` |
+| `sensor.potenza_batteria_in_scarica` | `sensor.inverter_battery_discharge_power` |
+| `sensor.potenza_casa` | `sensor.inverter_home_power` |
+| `sensor.potenza_solare_istantanea` | `sensor.inverter_solar_power` |
+| `sensor.autosufficienza_istantanea` | `sensor.inverter_self_sufficiency` |
+| `sensor.autosufficienza_oggi` | `sensor.inverter_self_sufficiency_today` |
+| `sensor.autosufficienza_ieri` | `sensor.inverter_self_sufficiency_yesterday` |
+| `sensor.autosufficienza_mese_corrente` | `sensor.inverter_self_sufficiency_month` |
+| `sensor.autosufficienza_anno_corrente` | `sensor.inverter_self_sufficiency_year` |
+
+Gli helper "somma di Riemann" si possono sostituire con i contatori `inverter_*_energy` e gli Utility Meter con i sensori `_today`, `_month` e `_year` (con attributo `last_period`). I nuovi contatori non ereditano lo storico degli helper: se ti serve, tienili.
 
 ## Scoperta registri
 Pagina del dispositivo → *Scarica diagnostica*: contiene i registri holding 0-60.
