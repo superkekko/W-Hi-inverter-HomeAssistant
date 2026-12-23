@@ -1,0 +1,12 @@
+{
+  "domain": "whi_inverter",
+  "name": "Western CO W-Hi Inverter",
+  "codeowners": ["@superkekko"],
+  "config_flow": true,
+  "documentation": "https://github.com/superkekko/W-Hi-inverter-HomeAssistant",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/superkekko/W-Hi-inverter-HomeAssistant/issues",
+  "requirements": ["pymodbus>=3.8.0"],
+  "version": "0.1.0"
+}

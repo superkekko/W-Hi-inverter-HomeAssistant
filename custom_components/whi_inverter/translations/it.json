@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "W-Hi",
+        "data": {
+          "host": "Indirizzo IP",
+          "port": "Porta",
+          "slave": "ID slave Modbus"
+        }
+      },
+      "reconfigure": {
+        "title": "W-Hi",
+        "data": {
+          "host": "Indirizzo IP",
+          "port": "Porta",
+          "slave": "ID slave Modbus"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile connettersi all'inverter"
+    },
+    "abort": {
+      "already_configured": "Già configurato",
+      "reconfigure_successful": "Riconfigurato"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Intervallo di lettura (secondi)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "solar_power": {
+        "name": "Potenza fotovoltaico"
+      },
+      "battery_power": {
+        "name": "Potenza batteria"
+      },
+      "grid_power": {
+        "name": "Potenza rete"
+      },
+      "home_power": {
+        "name": "Consumo casa"
+      },
+      "battery_soc": {
+        "name": "Carica batteria"
+      },
+      "ac_grid_voltage": {
+        "name": "Tensione rete"
+      },
+      "solar_string_1_voltage": {
+        "name": "Tensione stringa 1"
+      },
+      "solar_string_1_current": {
+        "name": "Corrente stringa 1"
+      },
+      "solar_string_2_voltage": {
+        "name": "Tensione stringa 2"
+      },
+      "solar_string_2_current": {
+        "name": "Corrente stringa 2"
+      },
+      "solar_energy": {
+        "name": "Energia prodotta"
+      },
+      "home_energy": {
+        "name": "Energia consumata"
+      },
+      "grid_import_energy": {
+        "name": "Energia prelevata dalla rete"
+      },
+      "grid_export_energy": {
+        "name": "Energia immessa in rete"
+      },
+      "battery_discharge_energy": {
+        "name": "Energia scaricata dalla batteria"
+      },
+      "battery_charge_energy": {
+        "name": "Energia caricata in batteria"
+      }
+    }
+  }
+}

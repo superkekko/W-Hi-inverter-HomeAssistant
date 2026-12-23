@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "W-Hi",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "slave": "Modbus slave ID"
+        }
+      },
+      "reconfigure": {
+        "title": "W-Hi",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "slave": "Modbus slave ID"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the inverter"
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "reconfigure_successful": "Reconfigured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "solar_power": {
+        "name": "Solar power"
+      },
+      "battery_power": {
+        "name": "Battery power"
+      },
+      "grid_power": {
+        "name": "Grid power"
+      },
+      "home_power": {
+        "name": "Home power"
+      },
+      "battery_soc": {
+        "name": "Battery SoC"
+      },
+      "ac_grid_voltage": {
+        "name": "AC grid voltage"
+      },
+      "solar_string_1_voltage": {
+        "name": "Solar string 1 voltage"
+      },
+      "solar_string_1_current": {
+        "name": "Solar string 1 current"
+      },
+      "solar_string_2_voltage": {
+        "name": "Solar string 2 voltage"
+      },
+      "solar_string_2_current": {
+        "name": "Solar string 2 current"
+      },
+      "solar_energy": {
+        "name": "Solar energy"
+      },
+      "home_energy": {
+        "name": "Home energy"
+      },
+      "grid_import_energy": {
+        "name": "Grid import energy"
+      },
+      "grid_export_energy": {
+        "name": "Grid export energy"
+      },
+      "battery_discharge_energy": {
+        "name": "Battery discharge energy"
+      },
+      "battery_charge_energy": {
+        "name": "Battery charge energy"
+      }
+    }
+  }
+}
