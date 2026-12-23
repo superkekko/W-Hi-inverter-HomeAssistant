@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/superkekko/W-Hi-inverter-HomeAssistant/main/custom_components/whi_inverter/brand/dark_logo@2x.png">
+    <img src="https://raw.githubusercontent.com/superkekko/W-Hi-inverter-HomeAssistant/main/custom_components/whi_inverter/brand/logo@2x.png" alt="Western CO" width="340">
+  </picture>
+</p>
+
 # Inverter W-Hi per Home Assistant
 
 [English](README.md)
