@@ -131,7 +131,7 @@ FLOWS = (
 
 SENSORS = (
     _power("solar_power", _raw(8)),
-    _power("battery_power", _raw(6, is_signed=True)),  # + discharge, - charge
+    _power("battery_power", _raw(6, is_signed=True)),  # + charge, - discharge
     _power("grid_power", _raw(14, is_signed=True)),  # - import, + export
     _power("home_power", _raw(22)),
     _power("grid_import_power", _flow("grid_import")),

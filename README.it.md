@@ -20,7 +20,7 @@ Non ufficiale: la mappa dei registri è ricavata per osservazione.
 ## Entità
 Potenze (fotovoltaico, casa, batteria, rete, più prelievo/immissione e carica/scarica separati), carica batteria, tensione di rete, stringhe, autosufficienza (istantanea, oggi, ieri, mese, anno) e contatori kWh (totale e giornaliero per ogni flusso; mese e anno per casa e prelievo).
 
-Segni grezzi: batteria + scarica / - carica, rete - prelievo / + immissione. I kWh sono integrati dalla potenza, quindi approssimati, e partono da zero all'installazione.
+Segni grezzi: batteria + carica / - scarica, rete - prelievo / + immissione. I kWh sono integrati dalla potenza, quindi approssimati, e partono da zero all'installazione.
 
 ## Sostituire gli helper
 

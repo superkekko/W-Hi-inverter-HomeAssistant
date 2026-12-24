@@ -16,15 +16,15 @@ def signed(value: int) -> int:
 
 def powers(registers: list[int]) -> dict[str, int]:
     """Split the power registers into one positive value per energy flow."""
-    battery = signed(registers[6])  # + discharge, - charge
+    battery = signed(registers[6])  # + charge, - discharge
     grid = signed(registers[14])  # - import, + export
     return {
         "solar": registers[8],
         "home": registers[22],
         "grid_import": max(-grid, 0),
         "grid_export": max(grid, 0),
-        "battery_discharge": max(battery, 0),
-        "battery_charge": max(-battery, 0),
+        "battery_discharge": max(-battery, 0),
+        "battery_charge": max(battery, 0),
     }
 
 

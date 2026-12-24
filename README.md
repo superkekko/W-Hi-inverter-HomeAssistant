@@ -20,7 +20,7 @@ Unofficial: the register map was derived by observation.
 ## Entities
 Power (solar, home, battery, grid, plus separate import/export and charge/discharge), battery SoC, grid voltage, PV strings, self-sufficiency (now, today, yesterday, month, year) and kWh counters (lifetime and today for every flow; month and year for home and grid import).
 
-Raw signs: battery + discharge / - charge, grid - import / + export. kWh values are integrated from power, so approximate, and start at zero on install.
+Raw signs: battery + charge / - discharge, grid - import / + export. kWh values are integrated from power, so approximate, and start at zero on install.
 
 ## Replacing helpers
 Helper names are an example from an Italian setup.
