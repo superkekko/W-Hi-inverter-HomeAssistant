@@ -18,7 +18,28 @@ Unofficial: the register map was derived by observation.
 3. Settings → Devices & services → Add integration → *Western CO W-Hi Inverter*.
 
 ## Entities
-Solar, battery (+ discharge / - charge), grid (+ import / - export) and home power, battery SoC, grid voltage, PV string voltage and current, and six kWh counters for the Energy dashboard (integrated from power, so approximate).
+Power (solar, home, battery, grid, plus separate import/export and charge/discharge), battery SoC, grid voltage, PV strings, self-sufficiency (now, today, yesterday, month, year) and kWh counters (lifetime and today for every flow; month and year for home and grid import).
+
+Raw signs: battery + charge / - discharge, grid - import / + export. kWh values are integrated from power, so approximate, and start at zero on install.
+
+## Replacing helpers
+Helper names are an example from an Italian setup.
+
+| Helper | Replace with |
+|---|---|
+| `sensor.potenza_rete_prelievo` | `sensor.inverter_grid_import_power` |
+| `sensor.potenza_rete_immisione` | `sensor.inverter_grid_export_power` |
+| `sensor.potenza_batteria_in_carica` | `sensor.inverter_battery_charge_power` |
+| `sensor.potenza_batteria_in_scarica` | `sensor.inverter_battery_discharge_power` |
+| `sensor.potenza_casa` | `sensor.inverter_home_power` |
+| `sensor.potenza_solare_istantanea` | `sensor.inverter_solar_power` |
+| `sensor.autosufficienza_istantanea` | `sensor.inverter_self_sufficiency` |
+| `sensor.autosufficienza_oggi` | `sensor.inverter_self_sufficiency_today` |
+| `sensor.autosufficienza_ieri` | `sensor.inverter_self_sufficiency_yesterday` |
+| `sensor.autosufficienza_mese_corrente` | `sensor.inverter_self_sufficiency_month` |
+| `sensor.autosufficienza_anno_corrente` | `sensor.inverter_self_sufficiency_year` |
+
+Riemann sum helpers can be replaced by the `inverter_*_energy` counters and utility meters by the `_today`, `_month` and `_year` sensors (with a `last_period` attribute). The new counters do not inherit helper history: keep the helpers if you need it.
 
 ## Register discovery
 Device page → *Download diagnostics* returns holding registers 0-60.
