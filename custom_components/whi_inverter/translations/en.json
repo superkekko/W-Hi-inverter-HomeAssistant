@@ -84,6 +84,63 @@
       },
       "battery_charge_energy": {
         "name": "Battery charge energy"
+      },
+      "grid_import_power": {
+        "name": "Grid import power"
+      },
+      "grid_export_power": {
+        "name": "Grid export power"
+      },
+      "battery_charge_power": {
+        "name": "Battery charge power"
+      },
+      "battery_discharge_power": {
+        "name": "Battery discharge power"
+      },
+      "self_sufficiency": {
+        "name": "Self-sufficiency"
+      },
+      "self_sufficiency_today": {
+        "name": "Self-sufficiency today"
+      },
+      "self_sufficiency_yesterday": {
+        "name": "Self-sufficiency yesterday"
+      },
+      "self_sufficiency_month": {
+        "name": "Self-sufficiency this month"
+      },
+      "self_sufficiency_year": {
+        "name": "Self-sufficiency this year"
+      },
+      "solar_energy_today": {
+        "name": "Solar energy today"
+      },
+      "home_energy_today": {
+        "name": "Home energy today"
+      },
+      "home_energy_month": {
+        "name": "Home energy this month"
+      },
+      "home_energy_year": {
+        "name": "Home energy this year"
+      },
+      "grid_import_energy_today": {
+        "name": "Grid import energy today"
+      },
+      "grid_import_energy_month": {
+        "name": "Grid import energy this month"
+      },
+      "grid_import_energy_year": {
+        "name": "Grid import energy this year"
+      },
+      "grid_export_energy_today": {
+        "name": "Grid export energy today"
+      },
+      "battery_discharge_energy_today": {
+        "name": "Battery discharge energy today"
+      },
+      "battery_charge_energy_today": {
+        "name": "Battery charge energy today"
       }
     }
   }

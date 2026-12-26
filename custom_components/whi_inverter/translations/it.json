@@ -84,6 +84,63 @@
       },
       "battery_charge_energy": {
         "name": "Energia caricata in batteria"
+      },
+      "grid_import_power": {
+        "name": "Potenza rete prelievo"
+      },
+      "grid_export_power": {
+        "name": "Potenza rete immissione"
+      },
+      "battery_charge_power": {
+        "name": "Potenza batteria in carica"
+      },
+      "battery_discharge_power": {
+        "name": "Potenza batteria in scarica"
+      },
+      "self_sufficiency": {
+        "name": "Autosufficienza istantanea"
+      },
+      "self_sufficiency_today": {
+        "name": "Autosufficienza oggi"
+      },
+      "self_sufficiency_yesterday": {
+        "name": "Autosufficienza ieri"
+      },
+      "self_sufficiency_month": {
+        "name": "Autosufficienza mese corrente"
+      },
+      "self_sufficiency_year": {
+        "name": "Autosufficienza anno corrente"
+      },
+      "solar_energy_today": {
+        "name": "Energia prodotta oggi"
+      },
+      "home_energy_today": {
+        "name": "Energia consumata oggi"
+      },
+      "home_energy_month": {
+        "name": "Energia consumata mese corrente"
+      },
+      "home_energy_year": {
+        "name": "Energia consumata anno corrente"
+      },
+      "grid_import_energy_today": {
+        "name": "Energia prelevata dalla rete oggi"
+      },
+      "grid_import_energy_month": {
+        "name": "Energia prelevata dalla rete mese corrente"
+      },
+      "grid_import_energy_year": {
+        "name": "Energia prelevata dalla rete anno corrente"
+      },
+      "grid_export_energy_today": {
+        "name": "Energia immessa in rete oggi"
+      },
+      "battery_discharge_energy_today": {
+        "name": "Energia scaricata dalla batteria oggi"
+      },
+      "battery_charge_energy_today": {
+        "name": "Energia caricata in batteria oggi"
       }
     }
   }
